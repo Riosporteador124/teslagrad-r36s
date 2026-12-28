@@ -1,0 +1,13 @@
+ADAPTADORES DANI — 2026-11-06
+Este paquete combina el cargador y las bibliotecas Linux usados durante el
+desarrollo del port con un preparador local de los datos del usuario.
+Los avisos NextOS heredados se conservan como atribución de procedencia;
+las menciones a Suzy Cube o a paquetes no incluidos describen su distribución
+de origen, no el contenido de estos adaptadores. Aquí sí se incluye el runtime
+Linux privado de R36, que solo se selecciona en su perfil reconocido.
+Los hashes y dependencias están en runtime.sha256 y compat/. Las bibliotecas
+Android de Unity/IL2CPP/FMOD, las texturas, escenas, audio y demás datos de los
+juegos no se incluyen. Se obtienen del APK/OBB/XAPK aportado por cada usuario.
+Las licencias de Python y sus módulos se conservan dentro de _preparador/.
+El código del preparador se entrega en preparar.py y recetas.py. Los cambios
+del adaptador específico disponibles se conservan en source/.
